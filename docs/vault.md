@@ -1,6 +1,6 @@
 # Your personal vault
 
-Tiller keeps its own conversation history in ordinary folders you control. You can read and back up those files without a sync account. This page describes the current development preview, which may be ahead of the latest release. See [sync preview](sync.md) for optional encrypted uploads and their current limits.
+Tiller keeps its own conversation history in ordinary folders you control. You can read and back up those files without a sync account. See [Personal vault sync](sync.md) for optional encrypted uploads and their limits.
 
 ## Manage local vaults
 
@@ -20,11 +20,11 @@ Each open vault has its own window. Closing a window stops only that vault's wor
 
 The default vault and vaults with an open window cannot be removed from the list. Working-folder mappings are retained for reopening a removed vault, but a mapping is not restored if another registered vault has since claimed that folder.
 
-Select **Sync settings** for the current vault to open Tiller Sync. Sign in with GitHub, review the account's sync access and expiry, then connect the vault to a cloud vault you already use on another device, or create a new one. The test service is selected automatically. GitHub authorization opens in your browser; the connection steps stay in Tiller. See [One cloud vault for all devices](sync.md#one-cloud-vault-for-all-devices).
+Select **Sync settings** for the current vault to open Tiller Sync. Sign in with **GitHub** or **Apple**, review your plan and expiry, then connect the vault to a cloud vault you already use on another device, or create a new one. The default sync service (`sync.tillerstudio.app`) is selected automatically. Browser authorization opens in your browser; the connection steps stay in Tiller. See [One cloud vault for all devices](sync.md#one-cloud-vault-for-all-devices).
 
-Test access is assigned to selected accounts and is not granted by signing in alone. Paid subscriptions are not on sale yet. To receive a remote vault, choose **From cloud** under the vault list in **Vault settings**, sign in with GitHub if needed, select the remote vault, and enter its password and a name for this device. The imported vault then opens in a window of its own and downloads its contents; **Go to its window** brings that window forward again. Your current vault and connection are preserved. A remote vault already connected on this device is reused instead of creating another copy.
+An active Tiller Sync subscription (or granted test access) is required to create cloud vaults and upload changes (local vaults are free without an account). To receive a remote vault, choose **From cloud** under the vault list in **Vault settings**, sign in if needed, select the remote vault, and enter its password and a name for this device. The imported vault then opens in a window of its own and downloads its contents; **Go to its window** brings that window forward again. Your current vault and connection are preserved. A remote vault already connected on this device is reused instead of creating another copy.
 
-Newly created and imported vaults go to `Tiller Vaults` in your home folder, outside Documents, which OneDrive may sync. **Change…** beside the location picks another folder for this device. On a new device the default vault is `Tiller Vaults/Tiller` too. Existing vaults, including an original `Documents/Tiller` vault, stay where they are until you move them: a vault's page has **Move to the default location** and **Move…**. Its window closes and opens again at the new place; conversations, instructions, memory and sync settings come along, and the old folder goes to the recycle bin once everything is copied. A vault with a conversation that is answering is moved after the answer. Other devices of a synced vault are not affected. Renaming changes only the display name. Development and isolated test profiles use a separate managed directory inside their profile. **Open folder** remains available for existing folders at any supported location. Server address overrides and the experimental encrypted-folder transport are available in advanced settings; the ordinary setup does not require them. See [sync preview](sync.md) for encryption and recovery details.
+Newly created and imported vaults go to `Tiller Vaults` in your home folder, outside Documents, which OneDrive may sync. **Change…** beside the location picks another folder for this device. On a new device the default vault is `Tiller Vaults/Tiller` too. Existing vaults, including an original `Documents/Tiller` vault, stay where they are until you move them: a vault's page has **Move to the default location** and **Move…**. Its window closes and opens again at the new place; conversations, instructions, memory and sync settings come along, and the old folder goes to the recycle bin once everything is copied. A vault with a conversation that is answering is moved after the answer. Other devices of a synced vault are not affected. Renaming changes only the display name. Development and isolated test profiles use a separate managed directory inside their profile. **Open folder** remains available for existing folders at any supported location. Server address overrides and the experimental encrypted-folder transport are available in advanced settings; the ordinary setup does not require them. See [Personal vault sync](sync.md) for encryption and recovery details.
 
 ## Combining vaults
 
@@ -101,7 +101,7 @@ The old `<userData>/vault/threads/` layout is imported while preserving its orig
 | `conversation.json` | History as Tiller displays it, including threads that changed engines |
 | `meta.json` | Conversation identity, title, engine and project information |
 | `transcript.jsonl` | Claude's native history snapshot |
-| `rollout.jsonl` | Local Codex history snapshot; not uploaded by the sync preview |
+| `rollout.jsonl` | Local Codex history snapshot; not uploaded by Tiller Sync |
 | `attachments/` | Attached images and durable generated image originals |
 | `.tiller/file-sync/` | Portable file and folder selection rules |
 
@@ -121,4 +121,4 @@ Engine-managed credentials, app-managed API keys, sync account tokens and plaint
 
 This boundary does not redact conversation content: a password or key pasted into a message, or included in a tool result or attachment, remains part of that history. Local vault files are ordinary plaintext files; end-to-end encryption protects the optional remote copy.
 
-The local vault works without synchronization. [Sync preview](sync.md) explains connection, disconnection, deletion, transfer and recovery separately.
+The local vault works without synchronization. [Personal vault sync](sync.md) explains connection, disconnection, deletion, transfer and recovery separately.

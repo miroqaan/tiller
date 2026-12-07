@@ -6,6 +6,25 @@ each with its notes. This file collects them in one place.
 The version numbers are Tiller's own. The engine versions a release carries are
 named in its notes, because updating an engine means releasing the app.
 
+## 0.4.0 — 2026-12-08
+
+Windows x64 release with **Tiller Sync**, **mobile remote control**, and **automatic updates** enabled. The installer is not code-signed yet.
+
+| Engine | Version |
+|---|---|
+| Claude Code | 2.1.322 (Agent SDK 0.3.322) |
+| Codex | 0.167.0 |
+
+- **Tiller Sync open.** End-to-end encrypted cloud vault sync is enabled in packaged installers. Sign in with GitHub or Apple, subscribe to Tiller Sync ($8/month on the web via Paddle), and sync up to 10 cloud vaults (50 GB total, up to 25 GB per vault) with an active plan or test access. Local vaults remain free without an account.
+- **Mobile remote control open.** Settings → Mobile is enabled in packaged installers to pair with the Tiller Studio iOS companion app (pending App Store release / available via TestFlight) over end-to-end encrypted relay connections.
+- **Automatic updates.** Packaged builds check GitHub Releases for updates automatically (`latest.yml` + `.blockmap`).
+- **Vault wiki free for all.** Creating, editing, and restoring vault wiki pages no longer requires a paid plan.
+- **Search and tabs.** Two-stage hybrid conversation search (`Ctrl+F` / `Ctrl+Shift+F`), 1-character queries, reopening closed conversation tabs, browser tabs and popout windows with `Ctrl+Shift+T`, unified Back/Forward navigation across tab switches, and single-pane expand toggle.
+- **Queue and composer.** Send all queued messages with `Ctrl+Shift+Enter`, mark conversations read/unread (and mark all read), 1-click download and save-as for images and videos, external open-with actions on file previews, and Korean IME input stability fixes.
+- **Engine updates and stability.** Updated Claude Code to 2.1.322 and Codex to 0.167.0, improved save speed and sync recovery after re-subscribing or expired sessions, and fixed native browser overlay clipping during fullscreen media/diagram viewing.
+
+Notes and download: [Tiller 0.4.0](https://github.com/miroqaan/tiller/releases/tag/v0.4.0).
+
 ## 0.3.0 — 2026-10-30
 
 Third pre-release, **Windows x64 only**. The installer is not code-signed yet
