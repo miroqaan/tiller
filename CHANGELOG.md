@@ -6,6 +6,24 @@ each with its notes. This file collects them in one place.
 The version numbers are Tiller's own. The engine versions a release carries are
 named in its notes, because updating an engine means releasing the app.
 
+## 0.5.0 — 2026-12-13
+
+Windows x64 release adding **assistant mode**, **PC-to-PC remote work**, **system tray and CLI window controls**, **mobile remote security and media upgrades**, and **Gemini sign-in stability fixes**. The installer is not code-signed yet.
+
+| Engine | Version |
+|---|---|
+| Claude Code | 2.1.322 (Agent SDK 0.3.322) |
+| Codex | 0.167.0 |
+
+- **Assistant mode.** Pinned per-vault assistant entry on desktop and mobile with vault-wide inline triage, delegated task cards, engine switching, and `project_list` MCP support.
+- **PC-to-PC remote work.** Remote PC work window with host file explorer, file transfer, remote PTY terminal, and full vault access (local-only vaults stay opt-in while cloud vaults remain exposed).
+- **System tray and CLI controls.** System tray icon, close-to-tray, and CLI flags (`--tray`, `--show`, `--hide`, `--toggle-tray`, `--quit`) for background and remote window control, plus local control API thread creation (`POST /threads` and `thread_create`).
+- **Mobile remote upgrades.** End-to-end encrypted remote browser sign-in handoff viewer, iOS push notifications with encrypted lock-screen titles, per-connection forward secrecy, whole-app Face ID / passcode lock with privacy curtain, on-demand video sync and native playback, full-screen Mermaid/SVG touch zoom, plan and account usage display, and immediate rerun with image zoom.
+- **Gemini and browser stability.** Official Antigravity CLI in-app installer, serialized Gemini OAuth handshakes, deduplicated usage polling and `Authentication required` recovery, diverged Gemini sync merging, built-in browser popup `window.opener` / form POST fixes, and Windows Chrome foreground focus on banner open.
+- **Search, queue, and composer.** `Ctrl+I` AI search toggle, composer shortcuts during inline queued-message editing, Korean Space jump IME stall fixes, and preserved scroll position when sending or steering.
+
+Notes and download: [Tiller 0.5.0](https://github.com/miroqaan/tiller/releases/tag/v0.5.0).
+
 ## 0.4.0 — 2026-12-08
 
 Windows x64 release with **Tiller Sync**, **mobile remote control**, and **automatic updates** enabled. The installer is not code-signed yet.

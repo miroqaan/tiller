@@ -170,13 +170,13 @@ The phone app follows the phone's language.
 
 ## Status
 
-Tiller 0.4.0 is out for **Windows x64**. Download `Tiller-Setup-0.4.0-x64.exe` from the [Releases page](https://github.com/miroqaan/tiller/releases) or [tillerstudio.app/download/](https://tillerstudio.app/download/). The installer is not code-signed yet, so Windows SmartScreen warns about an unknown publisher; you can check the download against `SHA256SUMS.txt` first. Starting with 0.4.0, Tiller checks GitHub Releases for updates automatically. Tiller Sync and mobile remote settings are enabled in this release.
+Tiller 0.5.0 is out for **Windows x64**. Download `Tiller-Setup-0.5.0-x64.exe` from the [Releases page](https://github.com/miroqaan/tiller/releases) or [tillerstudio.app/download/](https://tillerstudio.app/download/). The installer is not code-signed yet, so Windows SmartScreen warns about an unknown publisher; you can check the download against `SHA256SUMS.txt` first. Tiller checks GitHub Releases for updates automatically. Tiller Sync and mobile remote settings are enabled in this release.
 
 Custom service addresses and the encrypted-folder option remain available in advanced settings. The folder option is for local testing on one filesystem; Dropbox-style file replication is unsupported.
 
 | Platform | State |
 |---|---|
-| Windows | x64 installer published (0.4.0, automatic updates enabled, not code-signed yet) |
+| Windows | x64 installer published (0.5.0, automatic updates enabled, not code-signed yet) |
 | iOS | Tiller Studio companion app (App Store submission / TestFlight) |
 | macOS | Not built or notarized yet |
 | Linux | AppImage planned |
