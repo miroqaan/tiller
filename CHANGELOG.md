@@ -6,6 +6,23 @@ each with its notes. This file collects them in one place.
 The version numbers are Tiller's own. The engine versions a release carries are
 named in its notes, because updating an engine means releasing the app.
 
+## 0.5.1 — 2026-12-15
+
+Windows x64 update refining **assistant mode**, **mobile remote preview and management**, **remote sign-in controls**, **Gemini conversation deletion**, and **Tiller Sync billing**. The installer is not code-signed yet.
+
+| Engine | Version |
+|---|---|
+| Claude Code | 2.1.322 (Agent SDK 0.3.322) |
+| Codex | 0.167.0 |
+
+- **Assistant mode polish.** Renamed the Korean assistant label to **어시스턴트** (with automatic migration of existing default labels) and removed vault-wide waiting triage cards from the assistant view so delegated task cards stay focused.
+- **Mobile file, markdown, and diff preview.** Added the `file.preview` desktop bridge and full-screen mobile code, markdown, and unified diff viewer with line-range highlighting, chunked transfer, and workspace boundary checks.
+- **Mobile conversation management and long-answer stability.** Added permanent mobile conversation deletion (`thread.delete`), automatic earlier-message loading with scroll anchoring, fixed long multi-tool answers being truncated to 512 characters by dropping hidden tool blocks before cutting visible text, hid completed reference study and review tasks from the mobile list, and fixed offline vault WASM decompression and multi-host loading.
+- **Remote sign-in termination.** Added `handoff.cancel` so waiting PC browser and Chrome sign-in requests can be ended remotely from mobile without opening the live viewer or sending a completion prompt to the agent, and removed the sign-in waiting banner from the top bars.
+- **Gemini and Sync fixes.** Deleting a Gemini conversation now removes its Antigravity CLI history files and summary record; the desktop Sync panel hides the Subscribe button when an active paid plan is present.
+
+Notes and download: [Tiller 0.5.1](https://github.com/miroqaan/tiller/releases/tag/v0.5.1).
+
 ## 0.5.0 — 2026-12-13
 
 Windows x64 release adding **assistant mode**, **PC-to-PC remote work**, **system tray and CLI window controls**, **mobile remote security and media upgrades**, and **Gemini sign-in stability fixes**. The installer is not code-signed yet.
